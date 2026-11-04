@@ -31,11 +31,11 @@ const matt = {
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#209](https://github.com/psykzz/cogs/pull/209) in [psykzz/cogs](https://github.com/psykzz/cogs)
-2. 🎉 Merged PR [#208](https://github.com/psykzz/cogs/pull/208) in [psykzz/cogs](https://github.com/psykzz/cogs)
-3. 💪 Opened PR [#208](https://github.com/psykzz/cogs/pull/208) in [psykzz/cogs](https://github.com/psykzz/cogs)
-4. 🗣 Commented on [#2](https://github.com/psykzz/wow-better-lfg/pull/2#issuecomment-6404858763) in [psykzz/wow-better-lfg](https://github.com/psykzz/wow-better-lfg)
-5. 💪 Opened PR [#2](https://github.com/psykzz/wow-better-lfg/pull/2) in [psykzz/wow-better-lfg](https://github.com/psykzz/wow-better-lfg)
+1. 🔒 Closed issue [#214](https://github.com/psykzz/cogs/issues/214) in [psykzz/cogs](https://github.com/psykzz/cogs)
+2. ℹ️ Assigned PR [#216](https://github.com/psykzz/cogs/pull/216) in [psykzz/cogs](https://github.com/psykzz/cogs)
+3. ℹ️ Unassigned PR [#216](https://github.com/psykzz/cogs/pull/216) in [psykzz/cogs](https://github.com/psykzz/cogs)
+4. 🔒 Closed issue [#215](https://github.com/psykzz/cogs/issues/215) in [psykzz/cogs](https://github.com/psykzz/cogs)
+5. ℹ️ Assigned issue [#215](https://github.com/psykzz/cogs/issues/215) in [psykzz/cogs](https://github.com/psykzz/cogs)
 <!--END_SECTION:activity-->
 
 
