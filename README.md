@@ -31,11 +31,11 @@ const matt = {
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#214](https://github.com/psykzz/cogs/issues/214) in [psykzz/cogs](https://github.com/psykzz/cogs)
-2. ℹ️ Assigned PR [#216](https://github.com/psykzz/cogs/pull/216) in [psykzz/cogs](https://github.com/psykzz/cogs)
-3. ℹ️ Unassigned PR [#216](https://github.com/psykzz/cogs/pull/216) in [psykzz/cogs](https://github.com/psykzz/cogs)
-4. 🔒 Closed issue [#215](https://github.com/psykzz/cogs/issues/215) in [psykzz/cogs](https://github.com/psykzz/cogs)
-5. ℹ️ Assigned issue [#215](https://github.com/psykzz/cogs/issues/215) in [psykzz/cogs](https://github.com/psykzz/cogs)
+1. 🚀 Published release [v1.0.13](https://github.com/psykzz/wow-autoshare/releases/tag/v1.0.13) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
+2. 🔒 Closed issue [#2](https://github.com/psykzz/wow-autoshare/issues/2) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
+3. 🎉 Merged PR [#3](https://github.com/psykzz/wow-autoshare/pull/3) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
+4. ℹ️ Assigned PR [#3](https://github.com/psykzz/wow-autoshare/pull/3) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
+5. ℹ️ Assigned PR [#3](https://github.com/psykzz/wow-autoshare/pull/3) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
 <!--END_SECTION:activity-->
 
 
