@@ -31,11 +31,11 @@ const matt = {
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.0.13](https://github.com/psykzz/wow-autoshare/releases/tag/v1.0.13) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
-2. 🔒 Closed issue [#2](https://github.com/psykzz/wow-autoshare/issues/2) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
-3. 🎉 Merged PR [#3](https://github.com/psykzz/wow-autoshare/pull/3) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
-4. ℹ️ Assigned PR [#3](https://github.com/psykzz/wow-autoshare/pull/3) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
-5. ℹ️ Assigned PR [#3](https://github.com/psykzz/wow-autoshare/pull/3) in [psykzz/wow-autoshare](https://github.com/psykzz/wow-autoshare)
+1. 🎉 Merged PR [#4](https://github.com/psykzz/wow-guildpricecheck/pull/4) in [psykzz/wow-guildpricecheck](https://github.com/psykzz/wow-guildpricecheck)
+2. 🎉 Merged PR [#18](https://github.com/psykzz/wow-cooldown-alert/pull/18) in [psykzz/wow-cooldown-alert](https://github.com/psykzz/wow-cooldown-alert)
+3. 🎉 Merged PR [#3](https://github.com/psykzz/wow-quickbuyout/pull/3) in [psykzz/wow-quickbuyout](https://github.com/psykzz/wow-quickbuyout)
+4. 🎉 Merged PR [#3](https://github.com/psykzz/wow-better-lfg/pull/3) in [psykzz/wow-better-lfg](https://github.com/psykzz/wow-better-lfg)
+5. 🎉 Merged PR [#1](https://github.com/psykzz/wow-way/pull/1) in [psykzz/wow-way](https://github.com/psykzz/wow-way)
 <!--END_SECTION:activity-->
 
 
