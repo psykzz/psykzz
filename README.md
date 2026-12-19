@@ -31,11 +31,11 @@ const matt = {
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4](https://github.com/psykzz/wow-guildpricecheck/pull/4) in [psykzz/wow-guildpricecheck](https://github.com/psykzz/wow-guildpricecheck)
-2. 🎉 Merged PR [#18](https://github.com/psykzz/wow-cooldown-alert/pull/18) in [psykzz/wow-cooldown-alert](https://github.com/psykzz/wow-cooldown-alert)
-3. 🎉 Merged PR [#3](https://github.com/psykzz/wow-quickbuyout/pull/3) in [psykzz/wow-quickbuyout](https://github.com/psykzz/wow-quickbuyout)
-4. 🎉 Merged PR [#3](https://github.com/psykzz/wow-better-lfg/pull/3) in [psykzz/wow-better-lfg](https://github.com/psykzz/wow-better-lfg)
-5. 🎉 Merged PR [#1](https://github.com/psykzz/wow-way/pull/1) in [psykzz/wow-way](https://github.com/psykzz/wow-way)
+1. ❗ Opened issue [#110](https://github.com/wowsims/exporter/issues/110) in [wowsims/exporter](https://github.com/wowsims/exporter)
+2. 🎉 Merged PR [#4](https://github.com/psykzz/wow-guildpricecheck/pull/4) in [psykzz/wow-guildpricecheck](https://github.com/psykzz/wow-guildpricecheck)
+3. 🎉 Merged PR [#18](https://github.com/psykzz/wow-cooldown-alert/pull/18) in [psykzz/wow-cooldown-alert](https://github.com/psykzz/wow-cooldown-alert)
+4. 🎉 Merged PR [#3](https://github.com/psykzz/wow-quickbuyout/pull/3) in [psykzz/wow-quickbuyout](https://github.com/psykzz/wow-quickbuyout)
+5. 🎉 Merged PR [#3](https://github.com/psykzz/wow-better-lfg/pull/3) in [psykzz/wow-better-lfg](https://github.com/psykzz/wow-better-lfg)
 <!--END_SECTION:activity-->
 
 
