@@ -31,11 +31,11 @@ const matt = {
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#565](https://github.com/Peterodox/Plumber/issues/565) in [Peterodox/Plumber](https://github.com/Peterodox/Plumber)
-2. ❗ Opened issue [#110](https://github.com/wowsims/exporter/issues/110) in [wowsims/exporter](https://github.com/wowsims/exporter)
-3. 🎉 Merged PR [#4](https://github.com/psykzz/wow-guildpricecheck/pull/4) in [psykzz/wow-guildpricecheck](https://github.com/psykzz/wow-guildpricecheck)
-4. 🎉 Merged PR [#18](https://github.com/psykzz/wow-cooldown-alert/pull/18) in [psykzz/wow-cooldown-alert](https://github.com/psykzz/wow-cooldown-alert)
-5. 🎉 Merged PR [#3](https://github.com/psykzz/wow-quickbuyout/pull/3) in [psykzz/wow-quickbuyout](https://github.com/psykzz/wow-quickbuyout)
+1. ❗ Opened issue [#7364](https://github.com/Polestar-Guides/polestar/issues/7364) in [Polestar-Guides/polestar](https://github.com/Polestar-Guides/polestar)
+2. 🗣 Commented on [#2](https://github.com/psykzz/wow-better-lfg/pull/2#issuecomment-8001841770) in [psykzz/wow-better-lfg](https://github.com/psykzz/wow-better-lfg)
+3. ❗ Opened issue [#565](https://github.com/Peterodox/Plumber/issues/565) in [Peterodox/Plumber](https://github.com/Peterodox/Plumber)
+4. ❗ Opened issue [#110](https://github.com/wowsims/exporter/issues/110) in [wowsims/exporter](https://github.com/wowsims/exporter)
+5. 🎉 Merged PR [#4](https://github.com/psykzz/wow-guildpricecheck/pull/4) in [psykzz/wow-guildpricecheck](https://github.com/psykzz/wow-guildpricecheck)
 <!--END_SECTION:activity-->
 
 
